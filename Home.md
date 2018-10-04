@@ -18,10 +18,11 @@ Buts du projet
 Le but du projet est de développer une application d’inventaire avec différentes fonctionnalités. Ces fonctionnalités sont décrites ci-dessous.
 
 ### Les fonctionnalités primordiales sont :
-* Gestion de compte
-* Ajout / suppression de produits
-* Affichage de notre inventaire
-* Page de création/édition de produit
+* Gestion de compte : un utilisateur représente un habitat avec sa propre liste de course, un habitat possède donc un stock, une liste de courses et une liste de recette personnalisable.
+* Ajout et suppression d'un produit
+* Affichage sous forme de liste du stock actuel de l'habitat
+* Page de création et d'édition de produit : 
+* * l'idée de base est de spécifier la quantité du produit par unité afin de simplifier la gestion des différents types d'unités (Boîte de 6 oeufs, etc ....)
 * Code de couleur pour la quantité nulle/faible(seuil)
 * Catégorisation grossière des produits
 * Liste de courses
