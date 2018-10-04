@@ -42,9 +42,9 @@ Le but du projet est de développer une application d’inventaire avec différe
    * Ce sont des listes personnalisable par l'utilisateur qui permette d'ajouter un ou plusieurs produits à la liste de courses
 
 ### Les fonctionnalités optionnelles sont :
-* Gestion d’image d’un produit : gérer la possibilité d'ajouter une image depuis un smartphone
-* Téléchargement PDF de la liste de course
-* Option d’impression de la liste de course
+* Gestion d’image d’un produit : 
+   * Gérer la possibilité d'ajouter une image depuis un smartphone
+* Exporter sous format PDF la liste de courses ou une option d'impression
 
 
 ## Maquettes
