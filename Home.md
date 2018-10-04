@@ -34,3 +34,5 @@ Le but du projet est de développer une application d’inventaire avec différe
 
 
 ## Maquettes
+
+[Maquette](https://1drv.ms/b/s!AvoTJwx-SeBTxBvPxuu6vrBRhiiA)
