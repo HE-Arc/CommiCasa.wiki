@@ -4,8 +4,8 @@
 
 ### Etudiant : 	
 * Dubois Jeremy, 
-* Luca Srdjenovic, 
-* Feuillade Julien
+* Feuillade Julien,
+* Srdjenovic Luca
 
 ### Professeur :
 * Grunenwald David
