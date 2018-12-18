@@ -47,7 +47,7 @@ Le but du projet est de développer une application d’inventaire avec différe
 * Exporter sous format PDF la liste de courses ou une option d'impression
 
 
-## Maquettes
+## Maquette
 
 [Maquette](https://1drv.ms/b/s!AvoTJwx-SeBTxBvPxuu6vrBRhiiA)
 
