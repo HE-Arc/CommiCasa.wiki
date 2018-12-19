@@ -10,6 +10,9 @@
 ### Professeur :
 * Grunenwald David
 
+### Assistant de cours :
+* Steve Visinand
+
 ### Situation initiale
 
 Lorsqu’on est amené à aller faire des commissions, on s’est tous demander ce qui était utile à racheter ou non en fonction de ce qu’il reste. De ce faite, nous avons décidé d’implémenter une application qui ferait l’inventaire des différents produits de la maison.
