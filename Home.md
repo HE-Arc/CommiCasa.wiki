@@ -2,8 +2,8 @@
 
 ## Compte possible déjà remplis
 
-Email : billy@test.ch
-MDP : secret
+* Email : billy@test.ch
+* MDP : secret
 
 ## Cahier des charges - Développement Web
 
